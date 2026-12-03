@@ -7,7 +7,7 @@ name = "tanukura-sockets"
 version = "0.1.0"
 description = "Tanukura desktop console (PyQt5) with bilingual EN/JP chrome, hardware telemetry, cartridge cards, and log drawer."
 readme = "README.md"
-license = { text = "AGPL-3.0-only" }
+license = { text = "MIT" }
 authors = [{ name = "Tanukura" }]
 requires-python = ">=3.11"
 dependencies = [
